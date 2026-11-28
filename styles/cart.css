@@ -59,3 +59,14 @@ body {
     margin-top: 10px;
     
 }
+
+.delete-btn {
+    cursor: pointer;
+    margin: 10px auto;
+    background-color: #3A8DFF;
+    width: 35px;
+    border: none;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    cursor: pointer;
+}
