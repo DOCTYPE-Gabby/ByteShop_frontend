@@ -48,7 +48,10 @@ body {
     height: fit-content;
     background-color: var(--product-card-bg);
     border-radius: 20px;
-    box-shadow: 0 1px 3px var(--product-card-shadow)
+    box-shadow: 0 1px 3px var(--product-card-shadow);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 .productCart > img {
     max-width: 100px;
@@ -64,7 +67,7 @@ body {
     cursor: pointer;
     margin: 10px auto;
     background-color: #3A8DFF;
-    width: 35px;
+    width: 100px;
     border: none;
     border-top-right-radius: 20px;
     border-bottom-right-radius: 20px;
