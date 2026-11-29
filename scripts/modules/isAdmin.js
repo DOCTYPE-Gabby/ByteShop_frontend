@@ -1,4 +1,4 @@
-export async function isAdminIsLogged() {
+export function isAdminIsLogged() {
   const userStr = window.localStorage.getItem("User");
   const user = JSON.parse(userStr)
  
