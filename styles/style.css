@@ -103,6 +103,9 @@ li {
   width: 100%;
   background: var(--bg-body);
   padding-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .Container-products {
@@ -233,7 +236,7 @@ li {
     background-color: #3A8DFF;
     color: #f0f4ffd7;
     width: 100px;
-    height: 28px;
+    height: 30px;
     border: none;
     border-radius: 20px;
 }
