@@ -3,11 +3,12 @@ import { isAdminIsLogged } from "./modules/isAdmin.js";
 
 const elementoPai = document.getElementById("container-products");
 const base_URL = "https://byteshop-backend-kgup.onrender.com/api/products";
+const mainContainer = document.getElementById('Main-container')
 const paragrafo = document.createElement("p");
 const lista = document.createElement("ul");
 let produtosArr = [];
 
-isAdminIsLogged();
+
 
 async function pegarDados() {
   try {
@@ -24,7 +25,10 @@ async function pegarDados() {
 
 function criarCard() {
   let listHTML = "<ul>";
-
+  const admin = isAdminIsLogged()
+  if (admin) {
+    mainContainer.innerHTML = `<button class="addBtn"><a>Adicionar Novo Item</a></button>`
+  }
   produtosArr.forEach((product) => {
     listHTML += `
       <li class="Card-produto">

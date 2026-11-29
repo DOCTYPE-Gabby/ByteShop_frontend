@@ -1,5 +1,5 @@
 :root {
-  --bg-body: linear-gradient(to bottom, #6ECFF6, #3A8DFF, #9B59B6);
+  --bg-body: linear-gradient(to bottom, #6ecff6, #3a8dff, #9b59b6);
   --accent-color: #a78bfa;
   --accent-color-hover: #8b5cf6;
   --highlight-color: #22d3ee;
@@ -16,13 +16,13 @@
   box-sizing: border-box;
 }
 
-html, body {
+html,
+body {
   width: 100%;
   height: 100%;
   overflow-x: hidden;
   color: #ffffffe8;
   font-family: sans-serif;
-  
 }
 
 input:focus {
@@ -35,10 +35,10 @@ a {
   color: #f0f4ffd7;
 }
 
-h1, h3 {
+h1,
+h3 {
   text-align: center;
   color: #f0f4ffd7;
-  
 }
 
 .Header-container {
@@ -48,7 +48,7 @@ h1, h3 {
   justify-content: space-between;
   align-items: center;
   padding: 15px;
-  background-color: #6ECFF6;
+  background-color: #6ecff6;
 }
 
 #header-span {
@@ -71,7 +71,7 @@ h1, h3 {
 }
 
 #search-btn {
-  background-color: #3A8DFF;
+  background-color: #3a8dff;
   width: 35px;
   border: none;
   border-top-right-radius: 20px;
@@ -79,7 +79,8 @@ h1, h3 {
   cursor: pointer;
 }
 
-#menu-img-user, #menu-img-cart {
+#menu-img-user,
+#menu-img-cart {
   width: 40px;
   height: 40px;
 }
@@ -150,8 +151,6 @@ li {
   margin: 5px auto;
 }
 
-
-
 .priceCart {
   width: 100%;
   display: flex;
@@ -186,34 +185,32 @@ li {
 }
 
 .Price::before {
-  content: 'R$: ';
+  content: "R$: ";
 }
 
 .Footer {
   width: 100%;
   height: 70px;
-  background-color: #9B59B6;
+  background-color: #9b59b6;
   text-align: center;
 }
 
-
 ::-webkit-scrollbar {
-  width: 6px; 
+  width: 6px;
 }
 
 ::-webkit-scrollbar-track {
-  background: transparent; 
+  background: transparent;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(255, 255, 255, 0.8); 
+  background: rgba(255, 255, 255, 0.8);
   border-radius: 10px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(255, 255, 255, 1); 
+  background: rgba(255, 255, 255, 1);
 }
-
 
 * {
   scrollbar-width: thin;
@@ -228,4 +225,19 @@ li {
   background-color: var(--bg-body);
   text-align: center;
   margin-top: 150px;
+}
+
+.addBtn {
+   cursor: pointer;
+    margin: 10px auto;
+    background-color: #3A8DFF;
+    color: #f0f4ffd7;
+    width: 100px;
+    height: 28px;
+    border: none;
+    border-radius: 20px;
+}
+
+.addBtn:hover {
+  background-color: #3a8cffcc;
 }
