@@ -23,12 +23,19 @@ async function pegarDados() {
   }
 }
 
+const admin = isAdminIsLogged()
+if (admin) {
+  const link = document.createElement("a");
+  link.href = "/admin.html";
+  link.textContent = "Adicionar Novo Item";
+  link.classList.add("addBtn");
+  mainContainer.prepend(link);
+
+}
+
 function criarCard() {
   let listHTML = "<ul>";
-  const admin = isAdminIsLogged()
-  if (admin) {
-    mainContainer.innerHTML = `<button class="addBtn"><a>Adicionar Novo Item</a></button>`
-  }
+
   produtosArr.forEach((product) => {
     listHTML += `
       <li class="Card-produto">
