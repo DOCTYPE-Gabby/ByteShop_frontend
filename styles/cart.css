@@ -78,3 +78,9 @@ body {
 .delete-btn:hover {
     background-color: #3a8cffcc;
 }
+
+#total {
+    width: fit-content;
+    margin: 0 auto;
+    background-color: transparent;
+}
