@@ -235,8 +235,9 @@ li {
     margin: 10px auto;
     background-color: #3A8DFF;
     color: #f0f4ffd7;
-    width: 100px;
-    height: 30px;
+    width: 130px;
+    height: 40px;
+    font-size: 12px;
     border: none;
     border-radius: 20px;
 }
