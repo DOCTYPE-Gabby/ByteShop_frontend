@@ -24,15 +24,14 @@ async function pegarDados() {
 }
 
 const admin = isAdminIsLogged()
-if (admin) {
+if (admin === true) {
   const link = document.createElement("a");
   link.href = "/admin.html";
   link.textContent = "Adicionar Novo Item";
   link.classList.add("addBtn");
   mainContainer.append(link);
 
-}
-
+} 
 function criarCard() {
   let listHTML = "<ul>";
 
