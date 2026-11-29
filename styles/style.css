@@ -240,6 +240,7 @@ li {
     font-size: 12px;
     border: none;
     border-radius: 20px;
+    text-align: center;
 }
 
 .addBtn:hover {
