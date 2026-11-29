@@ -1,13 +1,10 @@
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 :root {
- 
-  --bg-body: linear-gradient(to bottom, #6ECFF6, #3A8DFF, #9B59B6);
- 
-
+  --bg-body: linear-gradient(to bottom, #6ecff6, #3a8dff, #9b59b6);
 
   --accent-color: #a78bfa;
   --accent-color-hover: #8b5cf6;
@@ -21,66 +18,61 @@
 }
 
 html {
-    width: 100%;
-    height: 100%;
+  width: 100%;
+  height: 100%;
 }
 
 body {
-    width: 100%;
-    height: 100%;
-    background: var(--bg-body);
+  width: 100%;
+  height: 100%;
+  background: var(--bg-body);
 }
 
 .cartContainer {
-    width: 100%;
-    min-height: 100vh;
-    height: fit-content;
-    background: var(--bg-body);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 5px;
-    
+  width: 100%;
+  min-height: 100vh;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
 }
 .productCart {
-   
-    width: 40%;
-    height: fit-content;
-    background-color: var(--product-card-bg);
-    border-radius: 20px;
-    box-shadow: 0 1px 3px var(--product-card-shadow);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+  width: 40%;
+  height: fit-content;
+  background-color: var(--product-card-bg);
+  border-radius: 20px;
+  box-shadow: 0 1px 3px var(--product-card-shadow);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 .productCart > img {
-    max-width: 100px;
-    max-height: 100px;
-    border-radius: 10px;
-    display: block;
-    margin: auto;
-    margin-top: 10px;
-    
+  max-width: 100px;
+  max-height: 100px;
+  border-radius: 10px;
+  display: block;
+  margin: auto;
+  margin-top: 10px;
 }
 
 .delete-btn {
-    cursor: pointer;
-    margin: 10px auto;
-    background-color: #3A8DFF;
-    color: #f0f4ffd7;
-    width: 100px;
-    height: 28px;
-    border: none;
-    border-radius: 20px;
-    
+  cursor: pointer;
+  margin: 10px auto;
+  background-color: #3a8dff;
+  color: #f0f4ffd7;
+  width: 100px;
+  height: 28px;
+  border: none;
+  border-radius: 20px;
 }
 
 .delete-btn:hover {
-    background-color: #3a8cffcc;
+  background-color: #3a8cffcc;
 }
 
 #total {
-    width: fit-content;
-    margin: 0 auto;
-    background-color: transparent;
+  width: fit-content;
+  margin: 0 auto;
+  background-color: transparent;
 }
