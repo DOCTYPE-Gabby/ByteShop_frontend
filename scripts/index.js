@@ -3,7 +3,7 @@ import { isAdminIsLogged } from "./modules/isAdmin.js";
 
 const elementoPai = document.getElementById("container-products");
 const base_URL = "https://byteshop-backend-kgup.onrender.com/api/products";
-const mainContainer = document.getElementById('Main-container')
+const mainContainer = document.getElementById('main');
 const paragrafo = document.createElement("p");
 const lista = document.createElement("ul");
 let produtosArr = [];
@@ -29,7 +29,7 @@ if (admin) {
   link.href = "/admin.html";
   link.textContent = "Adicionar Novo Item";
   link.classList.add("addBtn");
-  mainContainer.prepend(link);
+  mainContainer.append(link);
 
 }
 
