@@ -67,9 +67,14 @@ body {
     cursor: pointer;
     margin: 10px auto;
     background-color: #3A8DFF;
+    color: #f0f4ffd7;
     width: 100px;
+    height: 28px;
     border: none;
-    border-top-right-radius: 20px;
-    border-bottom-right-radius: 20px;
+    border-radius: 20px;
     cursor: pointer;
+}
+
+.delete-btn:hover {
+    background-color: #3a8cffcc;
 }
