@@ -241,6 +241,7 @@ li {
     border: none;
     border-radius: 20px;
     text-align: center;
+    padding: 3px;
 }
 
 .addBtn:hover {
